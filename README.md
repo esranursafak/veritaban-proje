@@ -15,9 +15,9 @@ Hocamızın belirlediği özellikler doğrultusunda projemizde şu teknolojiler 
 ## 📌 Proje Durumu ve Yol Haritası
 - [x] GitHub Reposunun Oluşturulması ve Paylaşılması
 - [x] README.md Dosyasının Hazırlanması
-- [ ] ER Diyagramı Taslağının Çıkarılması (Hazırlanıyor)
-- [ ] Veritabanı Tablolarının (DDL) ve İlişkilerinin Tanımlanması 
-- [ ] İş Kuralları, Trigger ve Stored Procedure'lerin Yazılması
+- [x] ER Diyagramı Taslağının Çıkarılması (Hazırlanıyor)
+- [x] Veritabanı Tablolarının (DDL) ve İlişkilerinin Tanımlanması 
+- [x] İş Kuralları, Trigger ve Stored Procedure'lerin Yazılması
 - [ ] Backend API ve Frontend Arayüz Geliştirmeleri
 
 # veritaban-proje
@@ -38,7 +38,7 @@ Hocamızın belirlediği özellikler doğrultusunda projemizde şu teknolojiler 
 ## 📌 Proje Durumu ve Yol Haritası
 - [x] GitHub Reposunun Oluşturulması ve Paylaşılması
 - [x] README.md Dosyasının Hazırlanması
-- [ ] ER Diyagramı Taslağının Çıkarılması (Hazırlanıyor)
-- [ ] Veritabanı Tablolarının (DDL) ve İlişkilerinin Tanımlanması 
-- [ ] İş Kuralları, Trigger ve Stored Procedure'lerin Yazılması
+- [x] ER Diyagramı Taslağının Çıkarılması (Hazırlanıyor)
+- [x] Veritabanı Tablolarının (DDL) ve İlişkilerinin Tanımlanması 
+- [x] İş Kuralları, Trigger ve Stored Procedure'lerin Yazılması
 - [ ] Backend API ve Frontend Arayüz Geliştirmeleri
